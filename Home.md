@@ -14,10 +14,14 @@ db.put(newWord);
 db.put(newWord);
 ```
 
-As of 2nd Dec 2016 this will result in the same word stored twice.
-
-See also #36
+As of 2nd Dec 2016 this will result in the same word stored twice for exactly this code.
 Because newWord does not have an _id field an _id field is assigned two times in the put method.
+
+But currently new words are added with the loadWords(theWords) function (see below) and that function does not do that.
+
+Later on when words are retrieved from the database they will have an _id field and thus storing the same word again will not result in duplication.
+
+
 
 
 At the moment we only have as main use case
@@ -37,5 +41,26 @@ var LW = function(){
 ````
 
 So storing the same word without an _id field twice will not happen.
+
+https://github.com/hhzl/LearnWords2/issues/5 has
+````
+anLWdb.put({
+  _id: 10,
+  word: 'Apfel',
+  answer: 'apple',
+})
+````
+and a note that the requirement is that the object has an _id key.
+
+The regular case is that if words are loaded with
+
+   db.loadWords(theWords)
+
+or the synonym
+
+   db.importFrom(theWords);
+
+``db.put(aWord)`` is used. In the case there are no keys they are assigned.
+
  
 
