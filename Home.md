@@ -1,5 +1,44 @@
 Welcome to the LearnWords2 Developer notes wiki!
 
+## BoxOfQuestions API notes
+
+Currently we have
+````
+new BoxOfQuestions(db) {
+config = function(config){
+setNumberOfSteps = function(aNumber){
+recalculateIndexes = function(config){
+prototype.size = function(config){
+currQuestion = function(config){
+status = function(config){
+````
+
+https://github.com/hhzl/LearnWords2/issues/46 
+has
+
+**chooseRandomWord()**
+returns a random word object which has a date value which is less or
+equal to now.
+returns null if no such word is left
+https://github.com/hhzl/LearnWords2/issues/59
+
+**answerAnswerOptionsFor(aWord)**
+returns an Array of word objects
+
+
+**answerWasCorrectFor(aWord)**
+processes a correct answer
+
+**setNewDateFor(aWord)**
+sets a new date for the word to be asked again. The value chosen
+depends on the level/step the word is and the settings for calculating
+the new value.
+
+**answerWasWrongFor(aWord)**
+processes a wrong answer
+
+
+
 ## LWdb API notes
 
 
