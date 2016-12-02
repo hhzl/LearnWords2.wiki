@@ -54,11 +54,11 @@ and a note that the requirement is that the object has an _id key.
 
 The regular case is that if words are loaded with
 
-   db.loadWords(theWords)
+     db.loadWords(theWords)
 
 or the synonym
 
-   db.importFrom(theWords);
+     db.importFrom(theWords);
 
 ``db.put(aWord)`` is used. In the case there are no keys they are assigned.
 
