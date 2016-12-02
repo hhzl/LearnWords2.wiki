@@ -62,5 +62,8 @@ or the synonym
 
 ``db.put(aWord)`` is used. In the case there are no keys they are assigned.
 
+
+For release 0.1 this does not require action.
+
  
 
