@@ -16,3 +16,24 @@ db.put(newWord);
 
 As of 2nd Dec 2016 this will result in the same word stored twice.
 Because newWord does not have an _id field an _id field is assigned two times in the put method.
+
+
+At the moment we only have as main use case
+
+````
+"use strict";
+var LW = function(){
+
+    var db = new LWdb('learnWords');
+
+    db.loadWords(....)
+
+    var box = new LWBoxOfQuestions(db);
+
+    return box
+}();
+````
+
+So storing the same word without an _id field twice will not happen.
+ 
+
