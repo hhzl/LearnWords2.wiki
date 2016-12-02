@@ -38,6 +38,12 @@ the new value.
 processes a wrong answer
 
 
+**moveWordToLearnMode(aWord)**
+
+
+**moveWordToRepeatMode(aWord)**
+
+
 
 ## LWdb API notes
 
